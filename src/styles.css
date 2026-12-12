@@ -143,6 +143,7 @@ label.check input { width: 20px; height: 20px; accent-color: var(--gold2); }
 @keyframes sweep { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
 .welcome-card { position: relative; width: 100%; max-width: 400px; text-align: center; }
 .eyebrow-plain { color: var(--muted); font-size: .9rem; }
+.welcome-pre { color: var(--gold1); font-size: 1.25rem; letter-spacing: .12em; margin: 4px 0 0; }
 .welcome-title { font-size: clamp(2.8rem, 15vw, 4.4rem); line-height: .98; font-weight: 900; margin: 6px 0 4px; }
 .welcome-year { font-size: 1.6rem; letter-spacing: .5em; color: var(--gold1); margin: 0 0 28px; padding-left: .5em; }
 .welcome-card .field { text-align: left; }

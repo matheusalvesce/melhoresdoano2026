@@ -1,4 +1,4 @@
-# Friends Awards 2026
+# Melhores do Ano Carlo Acutis 2026
 
 Premiação interativa entre amigos: os participantes votam pelo celular e o apresentador comanda a cerimônia (preto e dourado, suspense, confete) pelo computador ligado ao projetor.
 

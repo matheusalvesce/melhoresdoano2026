@@ -73,7 +73,8 @@ function Join({ onJoined }) {
       <div className="welcome-glow" aria-hidden="true" />
       <form className="welcome-card" onSubmit={submit}>
         <p className="eyebrow-plain">Você foi convidado para a noite de gala</p>
-        <h1 className="display gold-text welcome-title">Friends<br />Awards</h1>
+        <p className="welcome-pre display">Melhores do Ano</p>
+        <h1 className="display gold-text welcome-title">Carlo<br />Acutis</h1>
         <p className="welcome-year display">2026</p>
         <label className="field">
           <span>Como seus amigos te chamam?</span>
@@ -138,7 +139,7 @@ function Dashboard({ me }) {
   return (
     <div className="screen app">
       <header className="topbar">
-        <div className="brand display gold-text">Friends Awards <span>2026</span></div>
+        <div className="brand display gold-text">Melhores do Ano Carlo Acutis <span>2026</span></div>
         <div className="who">Olá, <strong>{me.name}</strong></div>
       </header>
       <main className="content">

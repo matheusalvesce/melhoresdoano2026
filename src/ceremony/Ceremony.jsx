@@ -87,10 +87,10 @@ function Beams() {
 function Idle({ ended }) {
   return (
     <div className="scene center-col">
-      <p className="c-kicker">{ended ? 'Obrigado por esta noite' : 'A cerimônia vai começar em instantes'}</p>
-      <h1 className="c-title gold-shimmer">FRIENDS AWARDS</h1>
+      <p className="c-kicker">Melhores do Ano</p>
+      <h1 className="c-title gold-shimmer">CARLO ACUTIS</h1>
       <p className="c-year">2026</p>
-      {ended && <p className="c-sub">Até a próxima edição.</p>}
+      <p className="c-sub">{ended ? 'Obrigado por esta noite. Até a próxima edição.' : 'A cerimônia vai começar em instantes'}</p>
     </div>
   );
 }
@@ -99,8 +99,8 @@ function Opening() {
   return (
     <div className="scene center-col opening">
       <div className="curtain left" /><div className="curtain right" />
-      <p className="c-kicker delay1">Noite de gala</p>
-      <h1 className="c-title gold-shimmer rise">FRIENDS AWARDS</h1>
+      <p className="c-kicker delay1">Melhores do Ano</p>
+      <h1 className="c-title gold-shimmer rise">CARLO ACUTIS</h1>
       <p className="c-year delay2">2026</p>
       <div className="rule delay2" />
     </div>

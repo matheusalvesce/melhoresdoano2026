@@ -106,7 +106,7 @@ function Panel({ onLogout }) {
   return (
     <div className="screen admin">
       <header className="topbar">
-        <div className="brand display gold-text">Painel · Friends Awards <span>2026</span></div>
+        <div className="brand display gold-text">Painel · Melhores do Ano Carlo Acutis <span>2026</span></div>
         <div className="top-actions">
           <span className="muted">{snap.participants.length} participante(s)</span>
           <button className="btn ghost sm" onClick={() => { navigator.clipboard?.writeText(shareUrl); toast('Link dos participantes copiado'); }}>Copiar link dos participantes</button>

@@ -1,5 +1,5 @@
 -- =====================================================================
--- FRIENDS AWARDS 2026 — esquema do banco (Supabase / PostgreSQL)
+-- MELHORES DO ANO CARLO ACUTIS 2026 — esquema do banco (Supabase / PostgreSQL)
 -- Cole este arquivo inteiro em: Supabase > SQL Editor > New query > Run
 -- Pode ser executado mais de uma vez sem quebrar.
 -- =====================================================================
